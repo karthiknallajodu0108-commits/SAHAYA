@@ -1,0 +1,6 @@
+{
+  "name": "RESQGRID — Autonomous Emergency Response & Supply Chain Intelligence",
+  "description": "Multi-agent emergency response and relief supply-chain coordination platform with weather intelligence, fleet routing, inventory optimization, and live flood simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
